@@ -66,3 +66,8 @@ MeuDiarioAcademico/
 
 ### Switch ativado
 ![Switch ativado](screenshots/switch-ativado.jpeg)
+
+
+---
+
+Entrega da Atividade 01 — Fundamentos de UI, Componentes e Layout (React Native / Expo).
